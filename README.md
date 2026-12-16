@@ -119,7 +119,7 @@ Running `./setup.sh` again performs the same steps. The systemd unit also runs `
 
 ### Local setup (without Docker)
 
-Requirements: Node.js ≥ 18, MariaDB or MySQL
+Requirements: Node.js ≥ 22 (Node 24 LTS empfohlen), MariaDB or MySQL
 
 ```bash
 # Install frontend dependencies
